@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Don Chuy",
+  "description": "Una aplicación elegante e innovadora para el Restaurante Don Chuy, con menú digital, reservas, pedidos para llevar y vistas dedicadas para Chef, Administrador, Meseros y Clientes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
